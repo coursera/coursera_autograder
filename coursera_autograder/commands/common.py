@@ -27,7 +27,7 @@ import os
 def container_parser():
     "Build an argparse argument parser to parse the command line."
 
-    # The following subcommands operate on a single containers. We centralize
+    # The following subcommands operate on a single container. We centralize
     # all these options here.
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument(

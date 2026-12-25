@@ -90,12 +90,12 @@ def set_logging_level(args):
 
 def docker_client_arg_parser():
     "Builds an argparse parser for docker client connection flags."
-    # The following subcommands operate on a single containers. We centralize
+    # The following subcommands operate on a single container. We centralize
     # all these options here.
     docker_parser = argparse.ArgumentParser(add_help=False)
     docker_parser.add_argument(
         '--docker-url',
-        help='The url of the docker demon.')
+        help='The url of the docker daemon.')
     docker_parser.add_argument(
         '--strict-docker-tls',
         action='store_true',
@@ -105,7 +105,7 @@ def docker_client_arg_parser():
         '--timeout',
         type=int,
         default=60,
-        help='Set the default timeout when interacting with the docker demon')
+        help='Set the default timeout when interacting with the docker daemon')
     return docker_parser
 
 
